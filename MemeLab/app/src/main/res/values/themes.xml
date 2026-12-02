@@ -15,7 +15,6 @@
         <item name="android:textColorSecondary">@color/studio_muted</item>
         <item name="android:textColorHint">#71717A</item>
         <item name="android:textColorHighlight">#40FFFFFF</item>
-        <item name="android:windowActionModeBackground">@color/studio_panel</item>
         <item name="android:buttonStyle">@style/StudioButton</item>
         <item name="android:seekBarStyle">@style/StudioSeekBar</item>
     </style>
